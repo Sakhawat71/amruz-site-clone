@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flying Angel - CuteBaby BD</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --pink: #e91e8c;
+  --hot-pink: #ff0080;
+  --dark-pink: #c0156e;
+  --light-pink: #fce4f3;
+  --green: #28a745;
+  --dark-green: #218838;
+  --text-dark: #222;
+  --text-pink: #e91e8c;
+  --white: #fff;
+}
+
+body {
+  font-family: 'Hind Siliguri', sans-serif;
+  background: #fff;
+  color: var(--text-dark);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+.fa-header {
+  background: #fff;
+  text-align: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid #f0c0de;
+}
+.fa-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--pink);
+  letter-spacing: 1px;
+}
+.fa-logo span { color: #ff6600; }
+.fa-tagline {
+  font-size: 11px;
+  color: #999;
+  letter-spacing: 2px;
+}
+
+/* ===== HERO BANNER ===== */
+.fa-hero-banner {
+  background: linear-gradient(135deg, var(--hot-pink) 0%, var(--dark-pink) 100%);
+  text-align: center;
+  padding: 18px 20px;
+}
+.fa-hero-banner h1 {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* ===== PRODUCT IMAGES ===== */
+.fa-product-images {
+  background: #fff9fd;
+  padding: 20px;
+  text-align: center;
+}
+.fa-product-images .img-grid {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.fa-product-images .img-slot {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #fce4f3, #f8b8e0);
+  border-radius: 8px;
+  border: 2px solid #f0c0de;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.fa-product-images .img-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fa-product-images .img-slot .placeholder-icon {
+  font-size: 40px;
+}
+.fa-img-label {
+  background: var(--pink);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+.fa-hero-desc {
+  color: var(--pink);
+  font-size: 14px;
+  font-weight: 600;
+  margin: 14px 0;
+  line-height: 1.8;
+}
+
+/* ===== BUTTONS ===== */
+.fa-btn-green {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--green), var(--dark-green));
+  color: #fff;
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 14px 32px;
+  border-radius: 50px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 15px rgba(40,167,69,0.4);
+  transition: all 0.3s;
+  letter-spacing: 0.5px;
+}
+.fa-btn-green:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(40,167,69,0.5);
+}
+.fa-btn-green::after { content: ' →'; }
+
+.fa-btn-pink {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--hot-pink), var(--dark-pink));
+  color: #fff;
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 12px rgba(233,30,140,0.3);
+  transition: all 0.3s;
+}
+.fa-btn-pink:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(233,30,140,0.4);
+}
+
+/* ===== PRICE SECTION ===== */
+.fa-price-section {
+  margin: 20px 15px;
+  border: 2px solid var(--pink);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.fa-price-section .section-title {
+  background: linear-gradient(135deg, var(--hot-pink), var(--dark-pink));
+  color: #fff;
+  text-align: center;
+  padding: 14px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.fa-price-body {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.fa-regular-price {
+  color: #999;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: line-through;
+}
+.fa-regular-price span {
+  color: #d00;
+  text-decoration: line-through;
+}
+.fa-offer-price {
+  color: var(--green);
+  font-size: 26px;
+  font-weight: 700;
+  margin: 6px 0;
+}
+.fa-price-note {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+/* ===== HOW IT WORKS ===== */
+.fa-how-section {
+  margin: 20px 15px;
+  border: 2px solid #f0c0de;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.fa-how-section .section-title {
+  background: linear-gradient(135deg, var(--hot-pink), var(--dark-pink));
+  color: #fff;
+  text-align: center;
+  padding: 14px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.fa-video-placeholder {
+  background: #f8f0f8;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 16px;
+  border: 2px dashed #f0c0de;
+  border-radius: 8px;
+  color: #aaa;
+  font-size: 14px;
+  flex-direction: column;
+  gap: 10px;
+}
+.fa-video-placeholder .play-btn {
+  width: 60px;
+  height: 60px;
+  background: var(--pink);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #fff;
+}
+.fa-how-note {
+  color: var(--pink);
+  font-size: 13px;
+  text-align: center;
+  padding: 0 16px;
+  margin-bottom: 16px;
+}
+.fa-how-section .btn-wrap {
+  text-align: center;
+  padding: 0 16px 20px;
+}
+
+/* ===== STEPS SECTION ===== */
+.fa-steps-section {
+  background: linear-gradient(135deg, var(--hot-pink) 0%, var(--dark-pink) 100%);
+  padding: 24px 15px;
+}
+.fa-steps-section .section-title {
+  color: #fff;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.fa-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.fa-step-card {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 10px;
+  padding: 16px 12px;
+  text-align: center;
+  color: #fff;
+}
+.fa-step-card .step-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+.fa-step-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.fa-step-card p {
+  font-size: 12px;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+.fa-steps-section .btn-wrap {
+  text-align: center;
+}
+
+/* ===== FAQ SECTION ===== */
+.fa-faq-section {
+  margin: 20px 15px;
+  border: 2px solid #f0c0de;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.fa-faq-section .section-title {
+  background: linear-gradient(135deg, var(--hot-pink), var(--dark-pink));
+  color: #fff;
+  text-align: center;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.fa-faq-item {
+  border-bottom: 1px solid #f0c0de;
+  cursor: pointer;
+}
+.fa-faq-item:last-of-type { border-bottom: none; }
+.fa-faq-q {
+  padding: 14px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s;
+}
+.fa-faq-q:hover { background: #fce4f3; }
+.fa-faq-q.active { background: #333; color: #fff; }
+.fa-faq-a {
+  padding: 0 16px;
+  font-size: 13px;
+  color: #555;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s, padding 0.3s;
+}
+.fa-faq-a.open {
+  max-height: 200px;
+  padding: 12px 16px;
+}
+.fa-faq-section .btn-wrap {
+  text-align: center;
+  padding: 16px;
+}
+
+/* ===== ORDER FORM SECTION ===== */
+.fa-order-section {
+  margin: 20px 15px;
+  background: #fff;
+}
+.fa-order-section .section-title {
+  background: linear-gradient(135deg, var(--hot-pink), var(--dark-pink));
+  color: #fff;
+  text-align: center;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 10px 10px 0 0;
+}
+.fa-order-form-box {
+  border: 2px solid #f0c0de;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 20px;
+}
+
+/* Product in cart */
+.fa-cart-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fce4f3;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.fa-cart-img {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #f8b8e0, #fce4f3);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+.fa-cart-name { font-weight: 700; font-size: 15px; }
+.fa-cart-qty {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.fa-qty-btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fa-qty-input {
+  width: 36px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px;
+  font-size: 14px;
+}
+
+/* Two column layout */
+.fa-form-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 600px) {
+  .fa-form-columns { grid-template-columns: 1fr; }
+  .fa-steps-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.fa-form-group {
+  margin-bottom: 14px;
+}
+.fa-form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+.fa-form-group label .required { color: #d00; }
+.fa-form-group input,
+.fa-form-group select,
+.fa-form-group textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px 12px;
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.fa-form-group input:focus,
+.fa-form-group select:focus {
+  border-color: var(--pink);
+}
+
+.fa-section-label {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 14px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #f0c0de;
+}
+
+/* Order summary */
+.fa-order-summary {
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+.fa-summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+.fa-summary-row:last-child { border: none; }
+.fa-summary-row.total {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--pink);
+}
+
+.fa-discount-row {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+.fa-discount-row input {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 9px 12px;
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+  outline: none;
+}
+.fa-discount-row button {
+  background: #555;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 9px 16px;
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fa-cod-note {
+  background: #f0f8ff;
+  border: 1px solid #b0d4f1;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 12px;
+  color: #555;
+  margin: 12px 0;
+}
+
+.fa-place-order-btn {
+  display: block;
+  width: 100%;
+  background: var(--pink);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 15px;
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-align: center;
+}
+.fa-place-order-btn:hover { background: var(--dark-pink); }
+
+/* ===== FOOTER ===== */
+.fa-footer {
+  background: #333;
+  color: #aaa;
+  text-align: center;
+  padding: 20px 15px;
+  font-size: 12px;
+  margin-top: 30px;
+}
+.fa-footer a { color: #ccc; text-decoration: none; margin: 0 8px; }
+.fa-footer .powered { color: var(--pink); }
+
+/* ===== WRAPPER ===== */
+.fa-page-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 30px rgba(0,0,0,0.1);
+}
+
+/* Divider wave */
+.fa-wave {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+</style>
+</head>
+<body>
+
+<div class="fa-page-wrapper">
+
+  <!-- Header -->
+  <div class="fa-header">
+    <div class="fa-logo">CuteBaby <span>BD</span></div>
+    <div class="fa-tagline">Smart • Trendy • Affordable</div>
+  </div>
+
+  <!-- Hero Banner -->
+  <div class="fa-hero-banner">
+    <h1>Flying Angel —আপনার সোনামণির মনোমুগ্ধকর মুহূর্ত নিশ্চিত!</h1>
+  </div>
+
+  <!-- Product Images -->
+  <div class="fa-product-images">
+    <div class="img-grid">
+      <div class="img-slot"><div class="placeholder-icon">🧸</div></div>
+      <div class="img-slot">
+        <div style="text-align:center; padding:10px;">
+          <div style="font-size:10px; font-weight:700; color:#e91e8c;">FLEXIBLE &amp; DURABLE PROPELLERS</div>
+          <div class="placeholder-icon" style="font-size:32px;">🧚‍♀️</div>
+        </div>
+      </div>
+      <div class="img-slot"><div class="placeholder-icon">🧚‍♀️</div></div>
+      <div class="img-slot"><div class="placeholder-icon">✨</div></div>
+    </div>
+
+    <p class="fa-hero-desc">
+      রিমোট ছাড়াই হাতে নিয়ন্ত্রণ করা! ফ্লাইং অ্যাঞ্জেল চার্জ দিন, অন করুন, হাতের উপর নিয়ে আসুন এবং উড়তে দেখুন।
+    </p>
+
+    <a href="#order-form" class="fa-btn-green">অর্ডার করতে ক্লিক করুন</a>
+  </div>
+
+  <!-- Price Section -->
+  <div class="fa-price-section">
+    <div class="section-title">Flying Angel এর মূল্য:</div>
+    <div class="fa-price-body">
+      <div class="fa-regular-price">রেগুলার প্রাইস: <span>৳১,১৫০</span></div>
+      <div class="fa-offer-price">আজকের অফার: ৳৮৫০</div>
+      <p class="fa-price-note">২ টি বা তার বেশি বেশি অর্ডার করলে ডেলিভারি চার্জ ফ্রি</p>
+      <a href="#order-form" class="fa-btn-pink">অর্ডার করুন</a>
+    </div>
+  </div>
+
+  <!-- How it Works -->
+  <div class="fa-how-section">
+    <div class="section-title">কিভাবে কাজ করে দেখুন:</div>
+    <div class="fa-video-placeholder">
+      <div class="play-btn">▶</div>
+      <span>ভিডিও এখানে যোগ করুন</span>
+    </div>
+    <p class="fa-how-note">এখন অর্ডার করুন—টাকা পাঠাই হলে অর্ডার বাতিল করতে পারবে</p>
+    <div class="btn-wrap">
+      <a href="#order-form" class="fa-btn-pink">অর্ডার করুন</a>
+    </div>
+  </div>
+
+  <!-- Steps Section -->
+  <div class="fa-steps-section">
+    <div class="section-title">স্টেপে Flying Angel উড়ান</div>
+    <div class="fa-steps-grid">
+      <div class="fa-step-card">
+        <div class="step-icon">✅</div>
+        <h3>চার্জ করুন</h3>
+        <p>USB কেবেল দিয়ে ফ্লাইং অ্যাঞ্জেল চার্জ করুন</p>
+      </div>
+      <div class="fa-step-card">
+        <div class="step-icon">✅</div>
+        <h3>অন করুন</h3>
+        <p>সুইচ অন করুন এবং লাইট জ্বলে উঠলে রেডি হয়ে যান</p>
+      </div>
+      <div class="fa-step-card">
+        <div class="step-icon">✅</div>
+        <h3>উড়তে দিন</h3>
+        <p>হাতের উপর রাখুন এবং আপনা আপনি উড়তে শুরু করবে</p>
+      </div>
+      <div class="fa-step-card">
+        <div class="step-icon">✅</div>
+        <h3>Tips</h3>
+        <p>খোলা জায়গায় ব্যবহার করুন এবং সেরা মজা উপভোগ করুন</p>
+      </div>
+    </div>
+    <div class="btn-wrap">
+      <a href="#order-form" class="fa-btn-green">অর্ডার করতে ক্লিক করুন</a>
+    </div>
+  </div>
+
+  <!-- FAQ Section -->
+  <div class="fa-faq-section">
+    <div class="section-title">Flying Angel সম্পর্কিত প্রশ্ন এবং উত্তর:</div>
+
+    <div class="fa-faq-item">
+      <div class="fa-faq-q active" onclick="toggleFaq(this)">
+        − এটি কি রিমোটে কন্ট্রোল?
+      </div>
+      <div class="fa-faq-a open">
+        না—এটা হাতে নিয়ন্ত্রণ করা, তাই মোবাইল ফোন বা রিমোট ছাড়াই পরিচালনাযোগ্য।
+      </div>
+    </div>
+    <div class="fa-faq-item">
+      <div class="fa-faq-q" onclick="toggleFaq(this)">
+        + কোথায় ফেলবো বাচ্চা?
+      </div>
+      <div class="fa-faq-a">
+        খোলা জায়গায় খেলার জন্য সবচেয়ে ভালো, তবে ঘরেও ব্যবহার করা যাবে।
+      </div>
+    </div>
+    <div class="fa-faq-item">
+      <div class="fa-faq-q" onclick="toggleFaq(this)">
+        + ব্র্যান্ড কি বিশ্বাসযোগ্য?
+      </div>
+      <div class="fa-faq-a">
+        হ্যাঁ, CuteBaby BD একটি বিশ্বাসযোগ্য অনলাইন শপ এবং সকল পণ্যে মান নিশ্চিত করা হয়।
+      </div>
+    </div>
+    <div class="fa-faq-item">
+      <div class="fa-faq-q" onclick="toggleFaq(this)">
+        + ডেলিভারি চার্জ কত?
+      </div>
+      <div class="fa-faq-a">
+        ঢাকার মধ্যে ৳৬০ এবং ঢাকার বাইরে ৳১২০। ২টি বা বেশি অর্ডারে ডেলিভারি ফ্রি।
+      </div>
+    </div>
+
+    <div class="btn-wrap">
+      <a href="#order-form" class="fa-btn-green">অর্ডার করতে ক্লিক করুন</a>
+    </div>
+  </div>
+
+  <!-- Order Form Section -->
+  <div class="fa-order-section" id="order-form">
+    <div class="section-title">অর্ডার করতে নিচের ফর্মটি পূরণ করুন</div>
+    <div class="fa-order-form-box">
+
+      <!-- Cart product -->
+      <p style="font-weight:700; font-size:15px; margin-bottom:12px;">Your Products</p>
+      <div class="fa-cart-product">
+        <div class="fa-cart-img">🧚‍♀️</div>
+        <div class="fa-cart-name">Flying Angel</div>
+        <div class="fa-cart-qty">
+          <button class="fa-qty-btn" onclick="changeQty(-1)">−</button>
+          <input class="fa-qty-input" id="qty-input" type="text" value="1">
+          <button class="fa-qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+        <div style="font-weight:700; font-size:15px; margin-left:10px;" id="cart-price">৳৮৫০</div>
+      </div>
+
+      <!-- Two column form -->
+      <div class="fa-form-columns">
+        <!-- Billing Details -->
+        <div>
+          <div class="fa-section-label">Billing details</div>
+
+          <div class="fa-form-group">
+            <label>আপনার নাম লিখুন <span class="required">*</span></label>
+            <input type="text" placeholder="আপনার সম্পূর্ণ নাম">
+          </div>
+          <div class="fa-form-group">
+            <label>ফোন নম্বর <span class="required">*</span></label>
+            <input type="tel" placeholder="01XXXXXXXXX">
+          </div>
+          <div class="fa-form-group">
+            <label>আপনার সম্পূর্ণ ঠিকানা <span class="required">*</span></label>
+            <input type="text" placeholder="বাড়ি নং, রাস্তা, এলাকা">
+          </div>
+
+          <div class="fa-section-label" style="margin-top:16px;">Shipping</div>
+          <div class="fa-form-group">
+            <label>জেলা নির্বাচন</label>
+            <select>
+              <option value="">জেলা নির্বাচন করুন</option>
+              <option>ঢাকা</option>
+              <option>চট্টগ্রাম</option>
+              <option>রাজশাহী</option>
+              <option>সিলেট</option>
+              <option>খুলনা</option>
+              <option>বরিশাল</option>
+              <option>ময়মনসিংহ</option>
+              <option>রংপুর</option>
+            </select>
+          </div>
+          <div class="fa-form-group">
+            <label>উপজেলা / থানা</label>
+            <input type="text" placeholder="আপনার উপজেলা">
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div>
+          <div class="fa-section-label">Your order</div>
+
+          <div class="fa-order-summary">
+            <div class="fa-summary-row">
+              <span>Product</span>
+              <span>Subtotal</span>
+            </div>
+            <div class="fa-summary-row">
+              <span>🧚‍♀️ Flying Angel × <span id="summary-qty">1</span></span>
+              <span id="summary-subtotal">৳৮৫০</span>
+            </div>
+            <div class="fa-summary-row">
+              <span>Subtotal</span>
+              <span id="summary-subtotal2">৳৮৫০</span>
+            </div>
+            <div class="fa-summary-row">
+              <span>Shipping</span>
+              <span>৳৬০</span>
+            </div>
+            <div class="fa-summary-row total">
+              <span>Total</span>
+              <span id="summary-total">৳৯১০</span>
+            </div>
+          </div>
+
+          <div class="fa-discount-row">
+            <input type="text" placeholder="Discount Code">
+            <button>Apply</button>
+          </div>
+
+          <div class="fa-cod-note">
+            💳 Cash on Delivery — Pay with cash upon delivery.
+          </div>
+
+          <button class="fa-place-order-btn" onclick="placeOrder()">
+            🔒 Place Order ৳<span id="btn-total">910</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="fa-footer">
+    <div style="margin-bottom:8px;">
+      <a href="#">Refund policy</a>
+      <a href="#">Privacy policy</a>
+      <a href="#">Terms of service</a>
+    </div>
+    <div>© Powered by <span class="powered">CuteBabyBD</span></div>
+  </div>
+
+</div>
+
+<script>
+const PRICE = 850;
+const SHIPPING = 60;
+
+function changeQty(delta) {
+  const input = document.getElementById('qty-input');
+  let qty = parseInt(input.value) || 1;
+  qty = Math.max(1, qty + delta);
+  input.value = qty;
+  updateSummary(qty);
+}
+
+function updateSummary(qty) {
+  const subtotal = PRICE * qty;
+  const shipping = qty >= 2 ? 0 : SHIPPING;
+  const total = subtotal + shipping;
+
+  document.getElementById('cart-price').textContent = '৳' + subtotal.toLocaleString('bn');
+  document.getElementById('summary-qty').textContent = qty;
+  document.getElementById('summary-subtotal').textContent = '৳' + subtotal.toLocaleString('bn');
+  document.getElementById('summary-subtotal2').textContent = '৳' + subtotal.toLocaleString('bn');
+  document.getElementById('summary-total').textContent = '৳' + total.toLocaleString('bn');
+  document.getElementById('btn-total').textContent = total;
+}
+
+function toggleFaq(el) {
+  const answer = el.nextElementSibling;
+  const isOpen = answer.classList.contains('open');
+  // close all
+  document.querySelectorAll('.fa-faq-a').forEach(a => a.classList.remove('open'));
+  document.querySelectorAll('.fa-faq-q').forEach(q => {
+    q.classList.remove('active');
+    q.textContent = q.textContent.replace(/^−/, '+');
+  });
+  if (!isOpen) {
+    answer.classList.add('open');
+    el.classList.add('active');
+    el.textContent = '− ' + el.textContent.replace(/^[+−]\s*/, '');
+  }
+}
+
+function placeOrder() {
+  alert('আপনার অর্ডার সফলভাবে গ্রহণ করা হয়েছে! শীঘ্রই আপনার সাথে যোগাযোগ করা হবে।');
+}
+
+// Handle direct qty input
+document.getElementById('qty-input').addEventListener('change', function() {
+  let qty = parseInt(this.value) || 1;
+  if (qty < 1) qty = 1;
+  this.value = qty;
+  updateSummary(qty);
+});
+</script>
+
+</body>
+</html>
